@@ -26,3 +26,5 @@ UWaveGestureLibraryX/
 UWaveGestureLibraryY/
 UWaveGestureLibraryZ/
 symbolic_fault_info_sorted_out.py
+nvidia_fix.sh
+requirements.lock.txt
